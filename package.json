@@ -1,0 +1,21 @@
+{
+  "name": "finance-backend",
+  "version": "1.0.0",
+  "description": "Finance management backend API using Node.js and Appwrite",
+  "main": "src/server.js",
+
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "morgan": "^1.10.1",
+    "node-appwrite": "^20.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
